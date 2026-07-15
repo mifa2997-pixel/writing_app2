@@ -1,0 +1,91 @@
+body {
+    font-family: 'Jua', 'Gowun Dodum', sans-serif;
+    background-color: #d1f047;
+    background-image: radial-gradient(#e0f2fe 2px, transparent 2px), radial-gradient(#e0f2fe 2px, #f0f9ff 2px);
+    background-size: 32px 32px;
+    background-position: 0 0, 16px 16px;
+    overflow-x: hidden;
+}
+
+/* 폰트 적용 구분 */
+.font-jua {
+    font-family: 'Jua', sans-serif;
+}
+.font-dodum {
+    font-family: 'Gowun Dodum', sans-serif;
+}
+
+/* 아기자기한 애니메이션 효과 */
+@keyframes float-slow {
+    0%, 100% { transform: translateY(0px) translateX(0px); }
+    50% { transform: translateY(-8px) translateX(4px); }
+}
+@keyframes float-mid {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-12px) rotate(2deg); }
+}
+@keyframes pop-bounce {
+    0% { transform: scale(0.9); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+@keyframes spin-soft {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-4px) rotate(-1deg); }
+    75% { transform: translateX(4px) rotate(1deg); }
+}
+
+.float-cloud-1 { animation: float-slow 7s ease-in-out infinite; }
+.float-cloud-2 { animation: float-slow 9s ease-in-out infinite 1.5s; }
+.cute-bounce { animation: float-mid 4.5s ease-in-out infinite; }
+.pop-effect { animation: pop-bounce 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.sun-spin { animation: spin-soft 40s linear infinite; }
+.shake-effect { animation: shake 0.3s ease-in-out infinite; }
+
+/* 초등 감성 네오 브루탈리즘 테두리 및 그림자 효과 */
+.cute-border {
+    border: 4px solid #1e293b;
+}
+.cute-shadow-yellow {
+    box-shadow: 6px 6px 0px #fef08a, 10px 10px 0px #1e293b;
+}
+.cute-shadow-blue {
+    box-shadow: 6px 6px 0px #bae6fd, 10px 10px 0px #1e293b;
+}
+.cute-shadow-pink {
+    box-shadow: 6px 6px 0px #fbcfe8, 10px 10px 0px #1e293b;
+}
+.cute-shadow-green {
+    box-shadow: 6px 6px 0px #bbf7d0, 10px 10px 0px #1e293b;
+}
+.cute-shadow-purple {
+    box-shadow: 6px 6px 0px #e9d5ff, 10px 10px 0px #1e293b;
+}
+.cute-shadow-orange {
+    box-shadow: 6px 6px 0px #fed7aa, 10px 10px 0px #1e293b;
+}
+.cute-shadow-button {
+    box-shadow: 4px 4px 0px #1e293b;
+}
+.cute-shadow-button:active {
+    box-shadow: 1px 1px 0px #1e293b;
+    transform: translate(3px, 3px);
+}
+
+/* 공책 줄눈 효과 */
+.notebook-lines {
+    background-image: linear-gradient(#041b38 1.5px, transparent 1.5px);
+    background-size: 100% 2.4rem;
+    line-height: 2.4rem;
+}
+
+/* 탭 활성화 스타일 */
+.grade-btn.active {
+    background-color: #fef08a !important;
+    transform: translateY(-2px);
+    box-shadow: 3px 3px 0px #1e293b !important;
+}
